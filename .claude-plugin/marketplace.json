@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "pressrelease-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn a short JSON file into a press release that reads and prints like a pro. Install via /plugin marketplace add isatimur/pressrelease-md or npx skills add isatimur/pressrelease-md.",
+  "plugins": [
+    {
+      "name": "pressrelease-md",
+      "source": "./",
+      "description": "pressrelease-md skill: facts → JSON → validate → theme previews → print-ready press release, email text and Markdown.",
+      "homepage": "https://isatimur.github.io/pressrelease-md/",
+      "license": "MIT",
+      "keywords": ["press-release", "pr", "pdf", "agent-skill"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "pressrelease-md",
+  "displayName": "Press Release",
+  "version": "0.1.0",
+  "description": "Turn a short JSON file into a press release that reads and prints like a pro. Print-ready HTML and PDF, a plain-text email version and Markdown, in five themes. Install: /plugin marketplace add isatimur/pressrelease-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/pressrelease-md/",
+  "repository": "https://github.com/isatimur/pressrelease-md",
+  "license": "MIT",
+  "keywords": ["press-release", "pr", "communications", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

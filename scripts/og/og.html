@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Press Release social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=IBM+Plex+Mono:wght@500;600&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #0f1411; color: #eceee9; position: relative; font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 26px; }
+  .stamp { align-self: flex-start; border: 3px solid #ff4b2b; color: #ff4b2b; padding: 8px 16px 7px; font-weight: 600; font-size: 20px; letter-spacing: .16em; text-transform: uppercase; transform: rotate(-2deg); }
+  h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 100px; line-height: .96; letter-spacing: -.02em; }
+  h1 em { color: #ff4b2b; }
+  p { font-family: "Instrument Serif", Georgia, serif; font-size: 34px; line-height: 1.18; color: #b9c1ba; max-width: 560px; }
+  .name { font-weight: 600; font-size: 22px; letter-spacing: .02em; color: #eceee9; }
+  .name i { font-style: normal; color: #ff4b2b; margin-right: 10px; }
+  .page { position: absolute; width: 330px; background: #fff; box-shadow: 0 4px 8px rgba(0,0,0,.3), 0 34px 70px rgba(0,0,0,.5); }
+  .back { right: 70px; top: 50px; transform: rotate(5deg); }
+  .front { right: 300px; top: 150px; transform: rotate(-4deg); }
+  .rule { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #ff4b2b; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="stamp">For immediate release</div>
+    <h1>Press <em>Release</em></h1>
+    <p>Turn a short JSON file into a press release that reads and prints like a pro.</p>
+    <div class="name"><i>###</i>pressrelease-md</div>
+  </div>
+  <img class="page back" src="../../site/shots/launch.jpg" alt="">
+  <img class="page front" src="../../site/shots/wire.jpg" alt="">
+  <div class="rule"></div>
+</body>
+</html>

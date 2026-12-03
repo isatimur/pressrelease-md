@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Press Release · Turn a short JSON file into a press release that reads and prints like a pro.</title>
+<meta name="description" content="Turn a short JSON file into a press release that reads and prints like a pro. An open-source agent skill and zero-dependency Node CLI with PDF, email and Markdown output.">
+<link rel="canonical" href="https://isatimur.github.io/pressrelease-md/">
+<meta name="theme-color" content="#0f1411">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Press Release">
+<meta property="og:description" content="Turn a short JSON file into a press release that reads and prints like a pro.">
+<meta property="og:url" content="https://isatimur.github.io/pressrelease-md/">
+<meta property="og:image" content="https://isatimur.github.io/pressrelease-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Press Release: Turn a short JSON file into a press release that reads and prints like a pro.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Instrument+Sans:wght@400..700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="strip">
+  <div class="wrap strip-row">
+    <p class="label"><b>For immediate release</b> · open source · MIT</p>
+    <p class="label">A4 and US Letter · PDF, email, Markdown</p>
+  </div>
+</div>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="pressrelease-md home"><i>###</i>pressrelease-md</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#formats">Formats</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="https://github.com/isatimur/pressrelease-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="stamp label">Press Release · agent skill</p>
+        <h1>Turn a short JSON file into a press release that <em>reads and prints</em> like a pro.</h1>
+        <p class="lede"><span class="dateline">Anywhere, 3 December 2026 —</span> Tell your coding agent what you are announcing. It writes a small JSON file, checks it, and gives you a print-ready PDF, an email version and Markdown. The headline, the dateline, the quotes, the boilerplate and the media contact all land where editors expect them.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/pressrelease-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx skills add isatimur/pressrelease-md</code></p>
+      </div>
+      <div class="hero-art">
+        <a class="sheet sheet-back" href="examples/product-launch-launch.html"><img src="shots/launch.jpg" width="1075" height="1521" alt="Page one of a product launch release in the launch theme: a tight sans headline, a lime release tag and a hanging label column"></a>
+        <a class="sheet sheet-front" href="examples/town-festival-wire.html"><img src="shots/wire.jpg" width="1075" height="1521" alt="Page one of a town festival release in the wire theme: a centred serif headline, a double rule and the contact block at the top right"></a>
+      </div>
+    </div>
+  </section>
+
+  <p class="more" aria-hidden="true">- more -</p>
+
+  <div class="facts-band">
+    <div class="wrap">
+      <ul class="facts">
+        <li><b>The right shape.</b> Release line, headline, subhead, dateline, quotes, boilerplate, contact and the ### end mark.</li>
+        <li><b>Real pagination.</b> Long releases flow onto more pages, with a running header and Page 2 of 3 footers.</li>
+        <li><b>Gentle checks.</b> Warns about long headlines, a missing dateline and an embargo already in the past.</li>
+        <li><b>Any script.</b> All text is escaped, and Arabic or Hebrew runs right to left.</li>
+        <li><b>No dependencies.</b> One Node script. Playwright is optional, for PDF.</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <blockquote class="ask">“Draft a press release for our folding cargo bike launch on 9 March, embargoed until 9am. Two quotes from the founders, and our press contact at the end.”
+        <footer>What you tell your agent</footer>
+      </blockquote>
+      <ol class="steps">
+        <li><h3>Say what is happening</h3><p>Give the news, the people and the date. The agent asks only for what is missing, and never invents a fact or a quote.</p></li>
+        <li><h3>Pick a look</h3><p>It shows your release in three themes, side by side. You choose one, or ask to see the other two.</p></li>
+        <li><h3>Send it</h3><p>You get a print-ready page and a PDF, plus a plain-text version for the email body and a Markdown copy.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <p class="more" aria-hidden="true">- more -</p>
+
+  <section id="themes" class="themes-sec" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes, five typographic identities</h2>
+      <p class="section-lede">Each theme has its own type, layout and page furniture. Every image here is page one of a real PDF printed by the engine. Open one to see the page itself. All organisations and people are invented.</p>
+      <div class="themes">
+        <figure>
+          <a href="examples/town-festival-wire.html"><img src="shots/wire.jpg" width="1075" height="1521" loading="lazy" alt="Wire theme: centred Baskerville headline, indented Times-style paragraphs, contact block at the top right"></a>
+          <figcaption><span class="label">01 · wire</span><b>Newswire classic</b>The format editors expect. Serif type, a double rule, contact at the top right.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/product-launch-launch.html"><img src="shots/launch.jpg" width="1075" height="1521" loading="lazy" alt="Launch theme: large tight grotesk headline, lime release tag, dateline in a hanging gutter"></a>
+          <figcaption><span class="label">02 · launch</span><b>Startup crisp</b>A tight grotesk headline, a hanging label gutter, mono details and one lime accent.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/nonprofit-grant-civic.html"><img src="shots/civic.jpg" width="1105" height="1430" loading="lazy" alt="Civic theme: a green banner, a soft serif headline, a marigold pull quote and a sage boilerplate panel on US Letter"></a>
+          <figcaption><span class="label">03 · civic</span><b>Nonprofit warm</b>A green banner, soft serif headline and marigold pull quotes. Shown on US Letter.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/gallery-exhibition-gallery.html"><img src="shots/gallery.jpg" width="1075" height="1521" loading="lazy" alt="Gallery theme: wide margins, a high-contrast Didone headline, centred italic quote and ultramarine accents"></a>
+          <figcaption><span class="label">04 · gallery</span><b>Gallery editorial</b>Wide margins, a Didone headline, centred quotes and one ultramarine accent.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/research-lab-gov.html"><img src="shots/gov.jpg" width="1075" height="1521" loading="lazy" alt="Gov theme: a letterhead with a round seal, a navy double rule, a boxed embargo line with the contact beside it"></a>
+          <figcaption><span class="label">05 · gov</span><b>Government formal</b>A letterhead and seal, a navy double rule, a boxed release line and justified text.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/research-lab-gov.html"><img src="shots/continued.jpg" width="1075" height="1521" loading="lazy" alt="Page two of the research release: a running header that says continued, the end of the story, the boilerplate and the page footer"></a>
+          <figcaption><span class="label">Page 2 of 2</span><b>Continued header</b>Later pages carry a running header and a footer with the release line and the page count.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <p class="more" aria-hidden="true">- more -</p>
+
+  <section id="formats" aria-labelledby="formats-title">
+    <div class="wrap">
+      <h2 id="formats-title">One file, three ways to send it</h2>
+      <div class="formats">
+<pre aria-label="The plain-text version of the product launch example"><code>Subject: Kestrel Row launches the Hollin, a folding cargo bike for narrow streets
+
+EMBARGOED UNTIL 09:00 GMT, 9 MARCH 2027
+Release No. KR-2027-03
+
+Kestrel Row launches the Hollin, a folding cargo bike for narrow streets
+
+A cargo bike that folds in the middle, stands on its end and fits in a
+hallway, a lift or a train vestibule.
+
+LEEDS, England, 9 March 2027 — Kestrel Row Bikes today introduced the
+Hollin, a folding cargo bike designed for people who live in flats,
+terraced streets and cities where space is tight.
+
+    “People kept telling us they wanted a cargo bike and had nowhere
+    to keep one. So we started with the hallway and drew the bike
+    around it.”
+    — Marta Oyelaran, Co-founder and design lead</code></pre>
+        <ul>
+          <li><b>Print and PDF</b>A4 or US Letter. Open the HTML and print, or run <code>pdf</code> when Playwright is installed.</li>
+          <li><b>Plain text for email</b><code>render --format text</code> gives a 72-column body with a Subject line, ready to paste. The text on the left is real output.</li>
+          <li><b>Markdown</b><code>render --format md</code> for a wiki, a CMS or a pull request.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="themes-sec" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Five examples to start from</h2>
+      <p class="section-lede">Every example is fictional: invented organisations, invented people, example.com addresses and phone numbers from the reserved fictional ranges.</p>
+      <ul class="examples">
+        <li><span class="num">01</span><h3>Product launch</h3><p>A folding cargo bike, embargoed until 9am, two founder quotes.</p><span class="links"><a href="examples/product-launch-launch.html">HTML</a><a href="examples/product-launch.txt">Text</a><a href="examples/product-launch.md">Markdown</a></span></li>
+        <li><span class="num">02</span><h3>Nonprofit grant</h3><p>A reading charity receives a grant. US Letter, US date style.</p><span class="links"><a href="examples/nonprofit-grant-civic.html">HTML</a><a href="examples/nonprofit-grant.txt">Text</a><a href="examples/nonprofit-grant.md">Markdown</a></span></li>
+        <li><span class="num">03</span><h3>Gallery exhibition</h3><p>A solo show of glass and cloth, with a preview evening.</p><span class="links"><a href="examples/gallery-exhibition-gallery.html">HTML</a><a href="examples/gallery-exhibition.txt">Text</a><a href="examples/gallery-exhibition.md">Markdown</a></span></li>
+        <li><span class="num">04</span><h3>Town festival</h3><p>A lantern night with a timetable list and a road closure.</p><span class="links"><a href="examples/town-festival-wire.html">HTML</a><a href="examples/town-festival.txt">Text</a><a href="examples/town-festival.md">Markdown</a></span></li>
+        <li><span class="num">05</span><h3>Research lab announcement</h3><p>A five-year seagrass study with a release number and two contacts.</p><span class="links"><a href="examples/research-lab-gov.html">HTML</a><a href="examples/research-lab.txt">Text</a><a href="examples/research-lab.md">Markdown</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="install" class="install-sec" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/pressrelease-md
+/plugin install pressrelease-md@pressrelease-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/pressrelease-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/pressrelease-md render release.json --out release.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Add <code>--format text</code> or <code>--format md</code> for the other versions.</p>
+    </div>
+  </section>
+
+  <p class="more last" aria-hidden="true">###</p>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">pressrelease-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/pressrelease-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

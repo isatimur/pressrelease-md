@@ -1,0 +1,42 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/pressrelease-md/main/schema/pressrelease-md.schema.json",
+  "organisation": "Marren Bay Coastal Laboratory",
+  "reference": "MBCL-2027-03",
+  "headline": "Marren Bay Coastal Laboratory begins a five-year study of seagrass and the shoreline",
+  "subhead": "The programme will survey the bay each season, share its data openly and train a new group of field scientists.",
+  "embargo": { "date": "2027-05-18", "time": "00:01", "timezone": "Europe/London" },
+  "dateline": { "city": "Marren Bay", "region": "Scotland", "date": "2027-05-18" },
+  "body": "The Marren Bay Coastal Laboratory today announced a five-year programme to study the seagrass meadows of the bay and the part they play in protecting the shoreline. The work begins this month and will cover every season, with surveys by boat, by diver and by drone.\n\nSeagrass grows on the sea floor in shallow, sheltered water. Scientists believe the meadows slow waves, hold sand in place and give young fish somewhere to shelter. The laboratory wants to measure how far this is true in Marren Bay, and how the meadows change from one year to the next.\n\nThe programme has three parts. The first is a map of every meadow in the bay, drawn from survey data and checked on the sea floor. The second is a record of the waves and sediment along the shore behind the meadows. The third is a training scheme for six early-career scientists, who will spend a year at the laboratory learning field methods.\n\nThe laboratory will publish its maps, measurements and methods on an open data page as each season is completed. Local fishing crews, harbour staff and school groups have been invited to help with sightings and with sample collection, and the laboratory will hold open days in the harbour hall.\n\nThe work is funded by the laboratory's core grant from its founding trust and by a partnership with the Northern Harbours Trust. Neither funder has any say over what the laboratory publishes.\n\nThe first survey boat leaves the harbour on 24 May. The laboratory will post an update after each season on its website, and it will share a full progress report at the end of the first year.\n\nResearchers are happy to speak to the press about the methods. Boat places for photographers and reporters are limited, so please contact the media office to book a day on the water.",
+  "quotes": [
+    {
+      "text": "Seagrass is easy to overlook because it lies under the surface. We want everyone who lives on this coast to know what is growing in front of their houses and why it matters.",
+      "name": "Dr Elspeth Varnham",
+      "title": "Programme lead",
+      "after": 2
+    },
+    {
+      "text": "A good map turns a guess into a question we can test. After five years we will know much more about the bay than we do now, and so will anyone who wants to look.",
+      "name": "Dr Kofi Delacroix-Hume",
+      "title": "Director, Marren Bay Coastal Laboratory",
+      "after": 4
+    }
+  ],
+  "boilerplate": "The Marren Bay Coastal Laboratory is an independent research centre on the north coast of Scotland. It studies the plants, animals and sediments of the shore, trains field scientists and shares its data with anyone who wants to use it.",
+  "contact": [
+    {
+      "name": "Fiona Strachan-Oduya",
+      "role": "Media officer",
+      "email": "media@marrenbay.example.org",
+      "phone": "07700 900567"
+    },
+    {
+      "name": "Dr Elspeth Varnham",
+      "role": "Programme lead",
+      "email": "seagrass@marrenbay.example.org",
+      "website": "https://marrenbay.example.org/seagrass"
+    }
+  ],
+  "theme": "gov",
+  "paper": "a4",
+  "lang": "en"
+}
